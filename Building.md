@@ -1,7 +1,6 @@
 ### CentOS
 
-<pre><code>
-git clone https://github.com/dfrc-korea/carpe.git
+<pre><code>git clone https://github.com/dfrc-korea/carpe.git
 cd carpe
 ./build.sh
 </code></pre>
