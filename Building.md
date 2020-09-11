@@ -1,12 +1,10 @@
 ### CentOS
 
-<pre>
-<code>
+<pre><code>
 git clone https://github.com/dfrc-korea/carpe.git
 cd carpe
 ./build.sh
-</code>
-</pre>
+</code></pre>
 
 ### Windows
 
