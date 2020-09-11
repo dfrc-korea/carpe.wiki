@@ -1,4 +1,5 @@
 ### CentOS
+Shell Script
 
 <pre><code>git clone https://github.com/dfrc-korea/carpe.git
 cd carpe
@@ -6,7 +7,9 @@ cd carpe
 </code></pre>
 
 ### Windows
+PowerShell Script
 
-`git clone https://github.com/dfrc-korea/carpe.git  
+<pre><code>git clone https://github.com/dfrc-korea/carpe.git  
 cd carpe  
-.\build.ps1`
+.\build.ps1
+</code></pre>
