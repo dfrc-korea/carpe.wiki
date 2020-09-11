@@ -1,11 +1,11 @@
 ### CentOS
 
-`git clone https://github.com/dfrc-korea/carpe.git`
-`cd carpe`
-`./build.sh`
+`git clone https://github.com/dfrc-korea/carpe.git
+cd carpe
+./build.sh`
 
 ### Windows
 
-`git clone https://github.com/dfrc-korea/carpe.git`
-`cd carpe`
-`.\build.ps1`
+`git clone https://github.com/dfrc-korea/carpe.git
+cd carpe
+.\build.ps1
