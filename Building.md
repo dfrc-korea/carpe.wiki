@@ -3,13 +3,37 @@
 
 
 # CentOS
-Shell Script
+## Git
+To retrieve the source from the repository make sure to install: git
 
-<pre><code>git clone https://github.com/dfrc-korea/carpe.git
-cd carpe
-./build.sh
+On a Redhat-based system it can be installed by running:
+<pre><code>yum install git
 </code></pre>
 
+## Installed
+To build carpe using the RedHat package tools make sure you have the following packages installed:
+<pre><code>yum install python python-devel
+yum groupinstall "Development Tools"
+</code></pre>
+
+## Install Carpe
+Git clone:
+<pre><code>git clone https://github.com/dfrc-korea/carpe.git
+</code></pre>
+
+Fix build.sh: change **python** -m venv ./venv to **python3** -m venv ./venv
+<pre><code>cd carpe
+vi build.sh
+</code></pre>
+
+To build carpe:
+<pre><code>./build.sh
+</code></pre>
+
+To use following commands to carpe installation correctly:
+<pre><code>cd carpe/cli
+../venv/bin/python carpe.py --info
+</code></pre>
 # Windows
 
 ## Git
