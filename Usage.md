@@ -18,7 +18,7 @@ Modify conf file:
 vi carpe.conf
 </code></pre>
 
-_carpe.conf_:
+_carpe.conf_
 <pre><code>[paths]
 root_storage_path = [path/to/storage]
 root_tmp_path = [path/to/temp]
