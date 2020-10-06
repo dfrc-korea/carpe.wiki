@@ -13,7 +13,7 @@
 </code></pre>
 
 # CentOS
-Modify configure file:
+Modify conf file:
 <pre><code>cd carpe/config
 vi carpe.conf
 </code></pre>
