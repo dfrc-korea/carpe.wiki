@@ -26,6 +26,11 @@ root_tmp_path = [path/to/temp]
 Set your **root_storage_path** and **root_tmp_path** in _carpe.conf_ file.
 
 ## Example use carpe
+Command:
 <pre><code>$cd carpe/cli
 $../venv/bin/python carpe.py /home/user/test.dd /home/user --modules ntfs-connector --cid 1 --eid 1 --sqlite
+</code></pre>
+Output:
+<pre><code>$ls /home/user
+1.db
 </code></pre>
