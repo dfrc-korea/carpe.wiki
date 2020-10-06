@@ -7,7 +7,7 @@ cd carpe
 </code></pre>
 
 # Windows
-Advanced PowerShell Script
+PowerShell Script
 
 <pre><code>git clone https://github.com/dfrc-korea/carpe.git  
 cd carpe  
