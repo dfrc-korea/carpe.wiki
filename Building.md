@@ -51,5 +51,7 @@ Change Powershell Execution Policy to Run Carpe:
 <pre><code>Set-ExecutionPolicy Unrestricted -> "A"</code></pre>
 
 ## Run Carpe
-<pre><code>Python .\cli\carpe.py [Input File Path(Source)] [Output Path(Output)] [--module option] [--advanced modules option] [--Case Id] [--Evidence Id] [--DB option]
+<pre><code>Python .\cli\carpe.py [Input File Path(Source)] [Output Path(Output)] 
+[--module option] [--advanced modules option] [--Case Id] 
+[--Evidence Id] [--DB option]
 </code></pre>
