@@ -18,11 +18,9 @@ Modify conf file:
 vi carpe.conf
 </code></pre>
 
-Set your **root_storage_path** and **root_tmp_path** in _carpe.conf_ file.
-
-carpe.conf:
+_carpe.conf_:
 <pre><code>[paths]
 root_storage_path = [path/to/storage]
 root_tmp_path = [path/to/temp]
 </code></pre>
-
+Set your **root_storage_path** and **root_tmp_path** in _carpe.conf_ file.
