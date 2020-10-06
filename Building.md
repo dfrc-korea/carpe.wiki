@@ -21,7 +21,7 @@ Git clone:
 <pre><code>git clone https://github.com/dfrc-korea/carpe.git
 </code></pre>
 
-Fix build.sh: change **python** -m venv ./venv to **python3** -m venv ./venv
+Modify build.sh: change **python** -m venv ./venv to **python3** -m venv ./venv
 <pre><code>cd carpe
 vi build.sh
 </code></pre>
