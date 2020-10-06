@@ -11,3 +11,16 @@
 
 <pre><code>python carpe.py -h
 </code></pre>
+
+# CentOS
+Modify configure file:
+<pre><code>cd carpe/config
+vi carpe.conf
+</code></pre>
+
+carpe.conf:
+<pre><code>[paths]
+root_storage_path = [path/to/storage]
+root_tmp_path = [path/to/temp]
+</code></pre>
+Set your **root_storage_path** and **root_tmp_path** in carpe.conf file.
