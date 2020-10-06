@@ -50,5 +50,6 @@ Installing the Requirements Library to Run Carpe in PowerShell:
 Change Powershell Execution Policy to Run Carpe:
 <pre><code>Set-ExecutionPolicy Unrestricted -> "A"</code></pre>
 
-
-<pre><code></code></pre>
+## Run Carpe
+<pre><code>Python .\cli\carpe.py [Input File Path(Source)] [Output Path(Output)] [--module option] [--advanced modules option] [--Case Id] [--Evidence Id] [--DB option]
+</code></pre>
