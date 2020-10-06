@@ -30,7 +30,7 @@ To build carpe:
 <pre><code>./build.sh
 </code></pre>
 
-To use following commands to carpe installation correctly:
+To confirm use following commands to carpe installation correctly:
 <pre><code>cd carpe/cli
 ../venv/bin/python carpe.py --info
 </code></pre>
