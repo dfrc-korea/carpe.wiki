@@ -44,10 +44,11 @@ To get the source Using git run:
 
 ## Install Carpe
 
-PowerShell Script
-
 Installing the Requirements Library to Run Carpe in PowerShell:
 <pre><code>.\carpe\build.ps1</code></pre>
 
 Change Powershell Execution Policy to Run Carpe:
 <pre><code>Set-ExecutionPolicy Unrestricted -> "A"</code></pre>
+
+
+<pre><code></code></pre>
