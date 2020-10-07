@@ -1,7 +1,3 @@
-
-# Introduction
-
-
 # CentOS
 ## Git
 To retrieve the source from the repository make sure to install: git
