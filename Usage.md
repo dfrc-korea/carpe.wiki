@@ -1,6 +1,6 @@
 # Standalone Version
 
-<pre><code>python carpe.py [source] [output] --modules shellbag_connector --cid [case_name] --eid [evidence_name] --sqlite
+<pre><code>python carpe.py [source] [output] --modules [module_name,...] --advanced_modules [advanced_module_name,...] --cid [case_name] --eid [evidence_name] --sqlite
 </code></pre>
 
 Now, We support these modules.
