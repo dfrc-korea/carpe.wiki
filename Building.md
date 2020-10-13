@@ -53,9 +53,3 @@ And enter "A"</code></pre>
 
 Installing the Requirements Library to Run Carpe in PowerShell:
 <pre><code>.\carpe\build.ps1</code></pre>
-
-
-
-## Run Carpe
-<pre><code>Python .\cli\carpe.py [Input File Path(Source)] [Output Path(Output)] [--module option] [--advanced modules option] [--Case Id] [--Evidence Id] [--DB option]
-</code></pre>
