@@ -32,6 +32,10 @@ To confirm use following commands to carpe installation correctly:
 </code></pre>
 # Windows
 
+## Python
+To build CARPE, The Python 3.7.x is required.
+The Python 3.7.x must be registered in the system environment variable.
+
 ## Git
 On Windows download git from: http://git-scm.com/download/win
 
@@ -40,11 +44,14 @@ To get the source Using git run:
 
 ## Install Carpe
 
+Change Powershell Execution Policy to Run Carpe:
+<pre><code>Set-ExecutionPolicy Unrestricted
+A</code></pre>
+
 Installing the Requirements Library to Run Carpe in PowerShell:
 <pre><code>.\carpe\build.ps1</code></pre>
 
-Change Powershell Execution Policy to Run Carpe:
-<pre><code>Set-ExecutionPolicy Unrestricted -> "A"</code></pre>
+
 
 ## Run Carpe
 <pre><code>Python .\cli\carpe.py [Input File Path(Source)] [Output Path(Output)] [--module option] [--advanced modules option] [--Case Id] [--Evidence Id] [--DB option]
