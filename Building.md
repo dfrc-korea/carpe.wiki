@@ -43,6 +43,12 @@ On Windows download git from: http://git-scm.com/download/win
 To get the source Using git run:
 <pre><code>git clone https://github.com/dfrc-korea/carpe.git</code></pre>
 
+## Visual Studio Community 2019
+Download from: https://visualstudio.microsoft.com/ko/vs/features/cplusplus/
+Install "Desktop development with C++"
+
+And Insta
+
 ## Install Carpe
 
 Change Powershell Execution Policy to Run Carpe:
