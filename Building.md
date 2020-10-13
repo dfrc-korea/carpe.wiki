@@ -45,8 +45,8 @@ To get the source Using git run:
 ## Install Carpe
 
 Change Powershell Execution Policy to Run Carpe:
-<pre><code>Set-ExecutionPolicy Unrestricted
-A</code></pre>
+<pre><code>Set-ExecutionPolicy Unrestricted</code></pre>
+And enter "A"
 
 Installing the Requirements Library to Run Carpe in PowerShell:
 <pre><code>.\carpe\build.ps1</code></pre>
