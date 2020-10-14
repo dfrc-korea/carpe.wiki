@@ -8,6 +8,8 @@ On a Redhat-based system it can be installed by running:
 
 ## Installed
 To build carpe using the RedHat package tools make sure you have the following packages installed:
+* **Python 3.7.x** is required.
+* **Python 3.7.x** must be registered in the system environment variable.
 <pre><code>yum install python python-devel
 yum groupinstall "Development Tools"
 </code></pre>
@@ -17,7 +19,8 @@ Git clone:
 <pre><code>git clone https://github.com/dfrc-korea/carpe.git
 </code></pre>
 
-Modify build.sh: change _**python** -m venv ./venv_ to _**python3** -m venv ./venv_
+Modify build.sh:
+* Change _**python** -m venv ./venv_ to _**python3** -m venv ./venv_
 <pre><code>cd carpe
 vi build.sh
 </code></pre>
