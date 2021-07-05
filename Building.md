@@ -60,9 +60,9 @@ And, install "Desktop development with C++"
 To run Carpe, We must change Powershell Execution Policy.
 
 Execute Powershell as administrator:
-<pre><code>Set-ExecutionPolicy Unrestricted
+<pre><code>Set-ExecutionPolicy Unrestricted</code></pre>
 
-And enter "A"</code></pre>
+And enter "A"
 
 
 Installing the Requirements Library to Run Carpe in PowerShell:
