@@ -66,4 +66,4 @@ And enter "A"</code></pre>
 
 
 Installing the Requirements Library to Run Carpe in PowerShell:
-<pre><code>.\carpe\build.ps1</code></pre>
+<pre><code>.\build.ps1</code></pre>
