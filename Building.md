@@ -62,7 +62,8 @@ To run Carpe, We must change Powershell Execution Policy.
 Execute Powershell as administrator:
 <pre><code>Set-ExecutionPolicy Unrestricted</code></pre>
 
-And enter "A"
+And enter
+<pre><code>A</code></pre>
 
 
 Installing the Requirements Library to Run Carpe in PowerShell:
